@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Menu, X, Moon, Sun } from "lucide-react";
-import { Logo } from "./Logo";
+import { Logo } from "../Logo";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/hooks/use-theme";
 
