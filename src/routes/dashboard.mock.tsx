@@ -501,6 +501,7 @@ function generateFeedback(answers: string[]): MockFeedback {
     confidence,
     problemSolving,
     overall,
+    summary,
     strengths: [
       avgLen > 200 ? "Detailed and well-structured explanations" : "Clear, concise responses",
       filledRatio > 0.7
